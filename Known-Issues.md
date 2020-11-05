@@ -1,0 +1,1 @@
+- As per this issue [Tsumihoroboshi#17](https://github.com/07th-mod/tsumihoroboshi/issues/47), the function `FadeAllBustshots()` does not actually clear all sprites - it only clears sprites on layers 1-19.
